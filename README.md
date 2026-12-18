@@ -143,7 +143,7 @@ Para evidenciar na prática o valor da especialização por arquivos, a mesma pe
 ---
 
 <a id="melhoria"></a>
-## 🚀 Melhoria implementadas
+## 🚀 Melhorias implementadas
 
 Além de reproduzir o fluxo base proposto no desafio (`vulnerability-analysis`, `security-basics.md`, ajuste de `persona.md` e `AGENTS.md`), foram implementadas duas melhorias para elevar a qualidade técnica do repositório:
 
