@@ -161,7 +161,6 @@ guardai-agente-ciberseguranca/
 ├── AGENTS.md                           # Orquestração principal: conecta persona, knowledge e skills
 ├── README.md                           # Documentação principal do projeto
 ├── .gitignore                          # Arquivos ignorados pelo Git
-├── images/                             # Prints e evidências de execução
 ├── agent/
 │   ├── persona.md                      # Persona atualizada com especialização em Segurança
 │   ├── app.py                          # Arquivo final corrigido (sem as falhas de app_original)
@@ -174,6 +173,7 @@ guardai-agente-ciberseguranca/
 │       └── owasp-top-10.md             # Melhoria extra: guia OWASP Top 10 (A01 a A10)
 ├── docs/
 │   ├── glossary.md                     # Glossário do projeto
+│   ├── README_DIO_ORIGINAL.md          # README.md original do projeto dio-agent
 │   └── youcom-mcp.md                   # Documentação de integração MCP
 └── skills/
     ├── ai-builder-path/
