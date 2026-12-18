@@ -28,7 +28,7 @@ Utilizando o runtime **Hermes Agent** no terminal do VS Code, nenhum modelo de I
 - [4. 🧠 O que foi criado e alterado](#arquivos-alterados)
 - [5. 🔬 Estudo de caso 1 — Análise de código (`app.py`)](#estudo-codigo)
 - [6. ⚖️ Estudo de caso 2 — GuardAI vs. Chat genérico](#comparativo)
-- [7. 🚀 Melhoria escolhida](#melhoria)
+- [7. 🚀 Melhorias implementadas](#melhoria)
 - [8. 📦 Estrutura do repositório](#estrutura)
 - [9. ▶️ Como executar o projeto](#execucao)
 - [10. 🔐 Boas práticas de segurança](#boas-praticas)
