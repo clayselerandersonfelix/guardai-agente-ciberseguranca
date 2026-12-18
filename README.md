@@ -14,6 +14,8 @@ Este projeto foi desenvolvido como entrega final do **Bootcamp Cibersegurança d
 
 Utilizando o runtime **Hermes Agent** no terminal do VS Code, nenhum modelo de IA foi retreinado: toda a especialização foi construída exclusivamente por meio de arquivos estruturados em Markdown (`persona.md`, `knowledge`, `skills` e `AGENTS.md`). O agente passa a entender o contexto, fazer perguntas antes de agir, avaliar impacto, probabilidade e severidade e orientar a correção de forma didática e ética.
 
+"A documentação original do repositório base da DIO está preservada em docs/README_DIO_ORIGINAL.md."
+
 > ⚠️ **Aviso de segurança:** todos os testes, códigos vulneráveis e cenários de servidor foram executados exclusivamente em ambiente de laboratório controlado, utilizando dados fictícios. As técnicas abordadas possuem foco estritamente educacional e defensivo (Blue Team / AppSec), sem uso de *exploits* destrutivos.
 
 ---
